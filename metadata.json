@@ -1,0 +1,6 @@
+{
+  "name": "Nico AI",
+  "description": "An AI assistant app named Nico AI that can chat, generate images, videos, and apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
